@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-08)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`b2c57cc`](https://github.com/stdlib-js/stdlib/commit/b2c57ccf2c715eb0d1711b4240e38e03957fb2c4) - **docs:** add missing comments [(#17244)](https://github.com/stdlib-js/stdlib/pull/17244) _(by Philipp Burckhardt)_
 -   [`b4c4d47`](https://github.com/stdlib-js/stdlib/commit/b4c4d47fa9cf2a46290970782f367c624b67f95c) - **docs:** improve doctests for ndarray instances in `ndarray/count-truthy` [(#16862)](https://github.com/stdlib-js/stdlib/pull/16862) _(by Tanu Saini)_
 -   [`dbe4c82`](https://github.com/stdlib-js/stdlib/commit/dbe4c820ea98330253b4054a5bc9b04b2293415b) - **docs:** propagate fixes to sibling packages [(#12677)](https://github.com/stdlib-js/stdlib/pull/12677) _(by Philipp Burckhardt, Athan Reines)_
 -   [`6d6b9d4`](https://github.com/stdlib-js/stdlib/commit/6d6b9d42d8904ca49fb55e2ca464780573886aa0) - **bench:** refactor to use string interpolation in `@stdlib/ndarray` [(#11446)](https:-/github.com/stdlib-js/stdlib/pull/11446) _(by Karan Anand)_
